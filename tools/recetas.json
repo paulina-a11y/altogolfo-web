@@ -1,0 +1,468 @@
+[
+  {
+    "titulo": "Almejas al vapor",
+    "slug": "almejas-al-vapor",
+    "seccion": "para-compartir",
+    "intro": "Las clásicas almejas al vapor, una opción rápida y sencilla con ingredientes sutiles que realzan el sabor de la almeja.",
+    "porciones": "Para compartir",
+    "tiempo": "15 min",
+    "ingredientes": [
+      {
+        "grupo": "",
+        "items": [
+          "500 g de almeja en su concha Alto Golfo",
+          "4 dientes de ajo picados finamente",
+          "150 ml de vino blanco",
+          "2 cucharadas de aceite de oliva",
+          "1 cucharada de chile de árbol seco (opcional)",
+          "1 hoja de laurel",
+          "20 g de perejil fresco picado finamente"
+        ]
+      }
+    ],
+    "preparacion": [
+      {
+        "grupo": "",
+        "pasos": [
+          "En una cacerola calienta el aceite y dora el ajo, ten cuidado de no quemarlo. Manténla a fuego medio.",
+          "Agrega las almejas en su concha y añade el vino blanco, el laurel y el chile seco. Tapa la cacerola.",
+          "Deja al fuego aproximadamente 5 minutos o hasta que las almejas abran.",
+          "Sirve con un poco de su caldo y el perejil fresco finamente picado.",
+          "Acompaña con pan."
+        ]
+      }
+    ],
+    "sugerencias": [
+      "Si lo prefieres, puedes sustituir el aceite de oliva por el equivalente en mantequilla sin sal."
+    ],
+    "maridaje": ""
+  },
+  {
+    "titulo": "Dip de almeja",
+    "slug": "dip-de-almeja",
+    "seccion": "para-compartir",
+    "intro": "Delicioso dip, ideal para que lo disfrutes con una cerveza acompañado por amigos.",
+    "porciones": "Para compartir",
+    "tiempo": "15 min",
+    "ingredientes": [
+      {
+        "grupo": "",
+        "items": [
+          "250 g de carne de almeja Alto Golfo (aproximadamente 5.5 kg de almeja en su concha)",
+          "180 g de queso crema",
+          "20 g de mantequilla",
+          "75 g de crema ácida",
+          "1 diente de ajo finamente picado",
+          "30 g de cebolla morada finamente picada",
+          "1 cucharadita de perejil seco",
+          "¼ de cucharadita de paprika",
+          "¼ de cucharadita de salsa Tabasco",
+          "105 ml de cerveza clara",
+          "Sal y pimienta al gusto",
+          "Tocino y cebollín para decorar"
+        ]
+      }
+    ],
+    "preparacion": [
+      {
+        "grupo": "",
+        "pasos": [
+          "Limpia las almejas, pícalas y reserva.",
+          "En una cacerola funde la mantequilla, agrega la cebolla y el ajo finamente picados y sofríelos a fuego medio.",
+          "Agrega la almeja y vierte la cerveza. Reduce el fuego.",
+          "Añade la crema ácida y el queso crema en trozos, mezcla hasta que se integre por completo el queso crema. Incorpora el perejil, la paprika y la salsa Tabasco.",
+          "Sazona con sal y pimienta al gusto.",
+          "Sirve el dip a una temperatura tibia, espolvorea trocitos de tocino crujiente y cebollín picado finamente para decorar."
+        ]
+      }
+    ],
+    "sugerencias": [
+      "Acompáñalo con pan caliente o totopos."
+    ],
+    "maridaje": ""
+  },
+  {
+    "titulo": "Almejas Rockefeller",
+    "slug": "almejas-rockefeller",
+    "seccion": "para-compartir",
+    "intro": "Una variante del platillo de ostiones nacido en Nueva Orleans, a finales del siglo XIX, en honor al empresario John D. Rockefeller: se decía que era tan rico como el mismo Rockefeller.",
+    "porciones": "Para compartir",
+    "tiempo": "30 min",
+    "ingredientes": [
+      {
+        "grupo": "",
+        "items": [
+          "250 g de almejas en su concha Alto Golfo (o 5 kgs de almeja fresca para cocer y desconchar)",
+          "140 g de espinaca",
+          "40 g de echalotes",
+          "2 dientes de ajo picados finamente",
+          "30 g de mantequilla sin sal",
+          "1 oz de whiskey",
+          "115 g de queso gouda",
+          "140 g de crema ácida",
+          "Pan molido para espolvorear"
+        ]
+      }
+    ],
+    "preparacion": [
+      {
+        "grupo": "",
+        "pasos": [
+          "Si decides utilizar almejas frescas, primero cuécelas al vapor. Desprende las almejas de su concha, limpialas y pícalas en trozos; conserva las conchas.",
+          "Pica finamente las espinacas, el echalote y el ajo.",
+          "En una sartén, a fuego medio, funde la mantequilla y sofríe el echalote con el ajo.",
+          "Añade la espinaca y luego la almeja.",
+          "Disminuye el fuego, agrega el whiskey y la crema. Mezcla.",
+          "Retira la sartén del fuego e incorpora el queso gouda rallado.",
+          "Precalienta el horno a 180°C.",
+          "Rellena las conchas y espolvoréalas con pan molido.",
+          "Hornea hasta que el pan se dore ligeramente.",
+          "Sírvelas calientes."
+        ]
+      }
+    ],
+    "sugerencias": [
+      "En caso de no encontrar echalotes, puedes sustituirlos por cebolla morada."
+    ],
+    "maridaje": ""
+  },
+  {
+    "titulo": "Gyozas rellenas de almeja",
+    "slug": "gyozas-rellenas-de-almeja",
+    "seccion": "para-compartir",
+    "intro": "Durante la Segunda Guerra Mundial, Japón trajo de China los jiaozi, conocidos popularmente como dumplings. Los japoneses los hicieron parte de su gastronomía y crearon una variante nipona: las gyozas. Estas empanaditas, cocinadas al vapor, resultan ser el vehículo perfecto para disfrutar del característico sabor de la almeja. Son ideales para abrir el apetito.",
+    "porciones": "Para compartir (10 a 15 porciones)",
+    "tiempo": "1 hora y media",
+    "ingredientes": [
+      {
+        "grupo": "Masa",
+        "items": [
+          "200 g de harina de trigo",
+          "130 ml de agua",
+          "1 ½ cucharadas de fécula de maíz",
+          "½ cucharada de sal"
+        ]
+      },
+      {
+        "grupo": "Relleno",
+        "items": [
+          "150 g de almeja en su concha Alto Golfo",
+          "20 ml de caldo de almeja Alto Golfo",
+          "15 g de cebolla",
+          "20 g de apio",
+          "15 g de zanahoria",
+          "10 g de mantequilla",
+          "1 cucharadita de fécula de maíz"
+        ]
+      },
+      {
+        "grupo": "Salsa",
+        "items": [
+          "10 ml de aceite de ajonjolí",
+          "20 ml de salsa soya",
+          "10 ml de vinagre de arroz",
+          "1 limón amarillo",
+          "½ chile serrano"
+        ]
+      }
+    ],
+    "preparacion": [
+      {
+        "grupo": "Masa",
+        "pasos": [
+          "Cierne la harina junto con la fécula de maíz.",
+          "En una taza agrega agua caliente y sal.",
+          "Añade el agua a la harina poco a poco mientras mezclas hasta formar una masa homogénea y tersa.",
+          "Haz una bolita con la masa y colócala dentro de una bolsa de plástico. Déjala en refrigeración como mínimo 1 hora, o puede reposar toda la noche."
+        ]
+      },
+      {
+        "grupo": "Relleno",
+        "pasos": [
+          "Cuece las almejas al vapor. Despréndelas de su concha, pícalas finamente y reserva la almeja y su caldo.",
+          "Pica la cebolla, el apio y la zanahoria finamente.",
+          "En una sartén, a fuego medio, funde la mantequilla y sofríe los vegetales ligeramente.",
+          "Añade la almeja.",
+          "En un recipiente incorpora el caldo de almeja con la fécula de maíz. Añade la mezcla a la sartén con el guiso, mezcla hasta incorporar y retira del fuego."
+        ]
+      },
+      {
+        "grupo": "Salsa",
+        "pasos": [
+          "Mezcla 5 ml de aceite de ajonjolí con la salsa soya, el vinagre y el jugo del limón.",
+          "Parte el chile serrano en láminas delgadas y agrega a la mezcla."
+        ]
+      },
+      {
+        "grupo": "Cómo armar las gyozas",
+        "pasos": [
+          "En una superficie enharinada y con ayuda de un rodillo, extiende la masa hasta conseguir un grosor no mayor a 2 mm.",
+          "Corta círculos de 10 cm de diámetro. Puedes usar un aro cortador para masa o un recipiente redondo para cortar círculos uniformes.",
+          "Al centro de cada círculo coloca un poco de relleno, aproximadamente 1 cucharadita, dejando las orillas libres.",
+          "Dobla por la mitad y presiona las orillas para formar una pequeña empanada.",
+          "En un plato vierte un poco de aceite de ajonjolí y moja la base de las gyozas.",
+          "Acomódalas en una sartén que tenga tapa.",
+          "Pon la sartén a fuego alto y dora la base de las gyozas.",
+          "Añade aproximadamente 50 ml de agua y tapa. Baja a fuego medio.",
+          "Cocina hasta que se evapore el agua.",
+          "Sirve y acompaña con la salsa."
+        ]
+      }
+    ],
+    "sugerencias": [
+      "En lugar de cocer las gyozas al vapor, puedes freírlas."
+    ],
+    "maridaje": "Un platillo de inspiración japonesa no puede estar mejor acompañado que con un sake (vino de arroz fermentado); una cerveza Sapporo también es una excelente opción."
+  },
+  {
+    "titulo": "Crema de almejas",
+    "slug": "crema-de-almejas",
+    "seccion": "fuertes",
+    "intro": "Platillo típico de la costa este de Estados Unidos, su origen se remonta a la necesidad que tenían los colonos de utilizar el producto a su alcance: cebolla, pan, papa, almejas. Tradicionalmente servido en una hogaza de pan, es un platillo tan popular que se disfruta en casi todo el mundo.",
+    "porciones": "Rinde 4 porciones",
+    "tiempo": "30 min",
+    "ingredientes": [
+      {
+        "grupo": "",
+        "items": [
+          "250 g de carne de almeja Alto Golfo (aproximadamente 5 kg de almeja en su concha)",
+          "100 ml de caldo de almeja Alto Golfo",
+          "80 g de apio",
+          "65 g de zanahoria",
+          "100 g de papa",
+          "30 g de cebolla",
+          "2 dientes de ajo picados finamente",
+          "45 g de mantequilla",
+          "45 g de harina de trigo",
+          "500 ml de leche",
+          "1 hoja de laurel",
+          "2 lonjas de tocino"
+        ]
+      }
+    ],
+    "preparacion": [
+      {
+        "grupo": "",
+        "pasos": [
+          "Corta la almeja en trozos y reserva.",
+          "En una sartén, fríe el tocino; cuando esté crujiente desmorona y reserva.",
+          "Pica la papa en cuadritos pequeños. Cuece y reserva.",
+          "Pica el apio y la zanahoria en cuadritos pequeños.",
+          "Pica el ajo y la cebolla finamente.",
+          "En una olla funde la mantequilla a fuego medio, sofríe la cebolla, el apio y la zanahoria. Añade la hoja de laurel y el ajo, sin dejar que se dore.",
+          "Agrega harina y con ayuda de una cuchara de madera revuelve hasta que la harina dore ligeramente.",
+          "Incorpora la leche y el caldo de almeja, revuelve constantemente con ayuda de un batidor globo de mano para evitar que se formen grumos.",
+          "Cuando la crema espese, añade la almeja en trozos y la papa.",
+          "Sazona a tu gusto.",
+          "Sírvela caliente, decora con trocitos de tocino."
+        ]
+      }
+    ],
+    "sugerencias": [
+      "Puede sustituir la mitad de la leche por su equivalente en crema para lograr una textura más cremosa."
+    ],
+    "maridaje": ""
+  },
+  {
+    "titulo": "Pasta alle vongole",
+    "slug": "pasta-alle-vongole",
+    "seccion": "fuertes",
+    "intro": "Concebido en la costa de Nápoles, este popular platillo italiano (que en español significa pasta con almejas) es parte de la alimentación de los pescadores del mar Mediterráneo. Puede prepararse in bianco: con aceite de oliva, ajo, perejil o in rosso: con salsa de tomate y perejil. En ambos casos se agrega vino blanco.",
+    "porciones": "Rinde 2 porciones",
+    "tiempo": "30 min",
+    "ingredientes": [
+      {
+        "grupo": "",
+        "items": [
+          "250 g de pasta larga",
+          "500 g de almejas en su concha Alto Golfo",
+          "50 ml de caldo de almeja Alto Golfo",
+          "100 ml de vino blanco",
+          "250 g de tomate maduro",
+          "200 g de puré de tomate",
+          "30 g de echalote",
+          "2 dientes de ajo finamente picados",
+          "1 cucharadita de hojuelas de chile de árbol seco",
+          "1 hoja de laurel",
+          "1 cucharada de orégano",
+          "50 g de aceitunas negras sin hueso",
+          "20 g de albahaca fresca",
+          "50 ml de aceite de oliva",
+          "1 cucharada de azúcar",
+          "Parmesano rallado",
+          "Sal y pimienta al gusto"
+        ]
+      }
+    ],
+    "preparacion": [
+      {
+        "grupo": "",
+        "pasos": [
+          "Calienta agua con sal en una olla profunda, al romper el hervor agrega la pasta y cuece hasta conseguir una pasta al dente. Cuela la pasta con un colador y reserva.",
+          "Para escaldar los tomates haz un pequeño corte en forma de cruz en la base del tomate, colócalos en una olla con agua hirviendo aproximadamente 1 minuto; sácalos y enseguida sumérgelos en agua helada. Vas a notar que partiendo de la cruz que hiciste será muy fácil pelarlos.",
+          "Pasa los tomates por un rallador y reserva.",
+          "Pica el ajo y el echalote finamente y reserva.",
+          "En una cacerola calienta el aceite de oliva a fuego medio. Agrega el echalote, el ajo, el tomate rallado, el puré de tomate y el chile de árbol. Añade la hoja de laurel y el orégano.",
+          "Agrega las almejas en su concha junto con el vino blanco y el caldo de almeja. Tapa la cacerola hasta que las conchas abran.",
+          "Retira las almejas del caldo. Deja seis almejas en su concha y reserva para decorar. Desprende el resto de su concha, límpialas y agrégalas a la salsa junto con la aceituna en trozos.",
+          "Añade azúcar para reducir la acidez del tomate.",
+          "Sazona con sal y pimienta al gusto; ten en consideración que los productos del mar suelen aportar sal.",
+          "Sirve la pasta y agrega la salsa. Como decoración, agrega la albahaca fresca picada finamente, el parmesano rallado y 3 almejas en su concha."
+        ]
+      }
+    ],
+    "sugerencias": [],
+    "maridaje": ""
+  },
+  {
+    "titulo": "Risotto con almejas y espárragos",
+    "slug": "risotto-con-almejas-y-esparragos",
+    "seccion": "fuertes",
+    "intro": "Un platillo originario de la región de Lombardía, al norte de Italia. Cuenta la leyenda que un enamorado quiso que en el día de su boda su prometida comiera un arroz único: utilizó queso parmesano y vino y consiguió una textura cremosa nunca antes vista. El risotto es una experiencia única y elegante.",
+    "porciones": "Rinde 4 porciones",
+    "tiempo": "25 min",
+    "ingredientes": [
+      {
+        "grupo": "",
+        "items": [
+          "250 g de arroz arborio",
+          "540 ml de agua",
+          "500 ml de caldo de almeja Alto Golfo",
+          "24 almejas en su concha Alto Golfo",
+          "20 espárragos verdes y tiernos cortados en trozos",
+          "100 ml de vino blanco",
+          "70 g de parmesano rallado",
+          "20 g de cebolla blanca finamente picada",
+          "35 g de mantequilla",
+          "10 ml de aceite de oliva"
+        ]
+      }
+    ],
+    "preparacion": [
+      {
+        "grupo": "",
+        "pasos": [
+          "Para cocer las almejas y obtener el caldo, colócalas en una olla con tapadera con 100 ml de agua y ponlas a hervir, tardarán de 5 a 10 minutos en abrirse, una vez que lo hagan retíralas y conserva el caldo. Deja 8 almejas en su concha para decorar y del resto conserva sólo la carne.",
+          "En una olla mezcla el agua con el caldo de almeja; hierve en este caldo los espárragos (previamente cortados en trozos de aproximadamente 1.5 cm) hasta que estén cocidos sin que hayan perdido su firmeza. Separa los espárragos y consérvalos en agua fresca.",
+          "En una cacerola calienta el aceite a fuego medio, añade la cebolla y el arroz y dóralos ligeramente. Reduce la flama al mínimo. Agrega la mitad del vino blanco y conforme se evapore agrega el caldo de almeja poco a poco. Mantén tapada la cacerola con una pequeña apertura para permitir que escape un poco el vapor.",
+          "Después de aproximadamente 15 minutos, el arroz estará cocido. Retíralo del fuego.",
+          "Añade la mantequilla en cubos, el queso parmesano, las almejas y el resto del vino blanco. Mezcla con cuidado utilizando una cuchara de madera y añade los espárragos hasta incorporarlos.",
+          "Sirve en un plato y decora con espárragos y almejas en su concha."
+        ]
+      }
+    ],
+    "sugerencias": [
+      "Para reducir el tiempo de preparación puedes utilizar carne de almeja fresca al vacío y caldo de almeja Alto Golfo."
+    ],
+    "maridaje": "La cremosidad del risotto, junto con el toque ligeramente añejo del parmesano, combina con tintos suaves ligeramente amaderados sin caer en lo demasiado mineral: prueba un Syrah joven o, del lado de los blancos, un Sauvignon Blanc no afrutado."
+  },
+  {
+    "titulo": "Clamtini rojo",
+    "slug": "clamtini-rojo",
+    "seccion": "en-el-bar",
+    "intro": "",
+    "porciones": "Rinde una porción",
+    "tiempo": "5 min",
+    "ingredientes": [
+      {
+        "grupo": "",
+        "items": [
+          "1 oz de caldo de almeja Alto Golfo",
+          "4 almejas cocidas Alto Golfo",
+          "1 oz de vodka",
+          "1 ½ oz de jugo de tomate",
+          "5 gotas de jugo Maggi",
+          "5 gotas de salsa Tabasco",
+          "1 oz de jugo de limón",
+          "Toque de salsa inglesa",
+          "Una pizca de sal",
+          "1 hoja de albahaca para decorar",
+          "Hielo"
+        ]
+      }
+    ],
+    "preparacion": [
+      {
+        "grupo": "",
+        "pasos": [
+          "En un vaso mezclador con hielo, añade todos los ingredientes, menos la almeja. Agita.",
+          "En una copa martinera, agrega un poco de hielo frapeado, sirve la almeja cocida.",
+          "Agrega el cóctel.",
+          "Decora con la hoja de albahaca."
+        ]
+      }
+    ],
+    "sugerencias": [],
+    "maridaje": ""
+  },
+  {
+    "titulo": "Clamtini verde",
+    "slug": "clamtini-verde",
+    "seccion": "en-el-bar",
+    "intro": "",
+    "porciones": "Rinde una porción",
+    "tiempo": "5 min",
+    "ingredientes": [
+      {
+        "grupo": "",
+        "items": [
+          "1 oz de caldo de almeja Alto Golfo",
+          "4 almejas cocidas Alto Golfo",
+          "1 oz de vodka",
+          "1 oz de jugo de pepino persa",
+          "3 gotas de salsa Tabasco",
+          "1 oz de jugo de limón",
+          "Una pizca de sal",
+          "Láminas de limón para decorar",
+          "Hielo"
+        ]
+      }
+    ],
+    "preparacion": [
+      {
+        "grupo": "",
+        "pasos": [
+          "Para el jugo de pepino, licúa un trozo del pepino persa con un chorrito de agua y cuélalo.",
+          "En un vaso mezclador, con hielo, añade todos los ingredientes, menos la almeja. Agita.",
+          "En una copa martinera escarchada con sal, sirve la almeja cocida.",
+          "Agrega la mezcla.",
+          "Decora con láminas de limón."
+        ]
+      }
+    ],
+    "sugerencias": [],
+    "maridaje": ""
+  },
+  {
+    "titulo": "Shot de almeja",
+    "slug": "shot-de-almeja",
+    "seccion": "en-el-bar",
+    "intro": "",
+    "porciones": "Rinde una porción",
+    "tiempo": "5 min",
+    "ingredientes": [
+      {
+        "grupo": "",
+        "items": [
+          "1 oz de mezcal",
+          "½ oz de licor de chile verde",
+          "½ oz de jugo de limón",
+          "1 almeja cocida Alto Golfo",
+          "Sal",
+          "Hielo"
+        ]
+      }
+    ],
+    "preparacion": [
+      {
+        "grupo": "",
+        "pasos": [
+          "En un vaso mezclador con hielo, agrega el mezcal, el licor de chile, el jugo de limón y una pizca de sal. Agita.",
+          "Sirve en un caballito y agrega la almeja."
+        ]
+      }
+    ],
+    "sugerencias": [],
+    "maridaje": ""
+  }
+]

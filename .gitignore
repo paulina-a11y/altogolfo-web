@@ -1,0 +1,5 @@
+# Fuentes pesadas: no se publican (viven en Drive / para-drive)
+/img/
+/rescate-squarespace/
+.DS_Store
+__pycache__/
