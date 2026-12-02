@@ -19,7 +19,7 @@ ffmpeg -loglevel error -y -ss 2 -i "$VID" -frames:v 1 -q:v 4 -vf scale=1920:-2 "
 ffmpeg -loglevel error -y -ss 2 -i "$VID" -frames:v 1 -q:v 5 -vf scale=800:-2 "$OUT/hero-800.jpg"
 
 # Productos y secciones (fuentes rescatadas de Squarespace)
-foto img/prod-chione-1.jpg chione
+foto "$FOT/Foto y video San Felo (Zoky)/FOTOS/Producto/Almeja 15.jpg" chione-costal
 foto img/prod-ostion-1.jpg ostion
 foto img/prod-mejillones.jpg mejillon
 foto img/prod-reina-1.jpg reina
@@ -50,10 +50,11 @@ sips -Z 1600 "$ID/Gráficos/Texturas y mapa/AG_Mapa_Blanco.png" --out $OUT/mapa.
 sips -Z 2000 -s format jpeg -s formatOptions 65 "$ID/Gráficos/Texturas y mapa/AG_Fondo_Azul.png" --out $OUT/textura-mar.jpg >/dev/null
 sips -Z 700 "$ID/Gráficos/AltoGolfo_Graficos_5.png" --out $OUT/grafico-ola.png >/dev/null
 cp img/icono-almeja.png $OUT/almeja-linea.png
-for i in 03:mayoreo 05:restaurantes 02:catering 06:envios 04:recetario; do
+# Los íconos de servicios son SVG dibujados a mano (assets/img/icono-*.svg)
+for i in 04:recetario; do
   sips -Z 160 "$ID/Iconos/AltoGolfo_Final-${i%%:*}.png" --out "$OUT/icono-${i##*:}.png" >/dev/null
 done
 sips -Z 512 "$ID/Iconos/AltoGolfo_Final-02.png" --out $OUT/favicon-512.png >/dev/null
 sips -Z 180 "$ID/Iconos/AltoGolfo_Final-02.png" --out $OUT/apple-touch-icon.png >/dev/null
-sips -Z 1200 -s format jpeg -s formatOptions 75 img/prod-chione-1.jpg --out $OUT/og.jpg >/dev/null
+sips -Z 1200 -s format jpeg -s formatOptions 75 "$FOT/Foto y video San Felo (Zoky)/FOTOS/Producto/Almeja 15.jpg" --out $OUT/og.jpg >/dev/null
 echo "listo: $(ls $OUT | wc -l) archivos, $(du -sh $OUT | cut -f1)"

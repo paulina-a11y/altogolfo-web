@@ -15,7 +15,7 @@ TOOLS = os.path.join(RAIZ, "tools")
 SITIO = "https://www.altogolfo.com"
 
 WA_NUM = "526462586705"
-WA_TXT = "Hola%2C%20quiero%20hacer%20un%20pedido%20de%20almeja"
+WA_TXT = "Hola%2C%20vengo%20del%20sitio%20web%20y%20quiero%20hacer%20un%20pedido"
 WA = f"https://wa.me/{WA_NUM}?text={WA_TXT}"
 EMAIL = "ventas@altogolfo.com"
 REDES = {
@@ -27,6 +27,13 @@ REDES = {
 SECCIONES = {"para-compartir": "Para compartir", "fuertes": "Fuertes", "en-el-bar": "En el bar"}
 
 e = html.escape
+
+
+def version(rel):
+    """Huella corta del archivo para que el navegador baje la versión nueva tras cada cambio."""
+    import hashlib
+    with open(os.path.join(RAIZ, rel), "rb") as f:
+        return hashlib.md5(f.read()).hexdigest()[:8]
 
 # ---------- íconos ----------
 I_WA = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>'
@@ -45,7 +52,7 @@ I_MENU = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="cu
 # ---------- productos (Fichas técnicas Alto Golfo, actualizado 16/06/2022) ----------
 PRODUCTOS = [
     {"id": "almeja-chione", "nombre": "Almeja Chione", "kicker": "Nuestro producto principal", "sci": "Chione spp.",
-     "img": "chione", "pie": "Almeja Chione, también llamada arenera o arrocera.",
+     "img": "chione-costal", "pie": "Almeja Chione, también llamada arenera o arrocera.",
      "desc": "Concha color blanco con crestas radiales color café a grisáceo. Disponible todo el año. Depurada en almacenamiento húmedo refrigerado, libre de arena. Certificada por Cofepris.",
      "talla": "4–7 cm", "vida": "6 días o más", "tarjeta": "Silvestre · Alto Golfo · 4–7 cm",
      "filas": [("Nombre común", "Almeja arenera o arrocera"),
@@ -166,7 +173,7 @@ def pagina(ruta, titulo, desc, cuerpo, actual="", og_img="og.jpg", extra_head=""
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Tenor+Sans&display=swap">
-<link rel="stylesheet" href="{p}assets/css/site.css">
+<link rel="stylesheet" href="{p}assets/css/site.css?v={version('assets/css/site.css')}">
 {extra_head}
 </head>
 <body>
@@ -175,7 +182,7 @@ def pagina(ruta, titulo, desc, cuerpo, actual="", og_img="og.jpg", extra_head=""
 {cuerpo(p)}
 </main>
 {pie(p)}
-<script src="{p}assets/js/site.js" defer></script>
+<script src="{p}assets/js/site.js?v={version('assets/js/site.js')}" defer></script>
 </body>
 </html>
 '''
@@ -214,7 +221,7 @@ def inicio(recetas):
     </a>''' for x in PRODUCTOS)
         servicios = "".join(f'''
       <div class="servicio revelar">
-        <img src="{p}assets/img/icono-{k}.png" alt="" width="64" height="64" loading="lazy">
+        <img src="{p}assets/img/icono-{k}.svg" alt="" width="64" height="64" loading="lazy">
         <h3 class="h3">{t}</h3>
         <p>{d}</p>
       </div>''' for k, t, d in SERVICIOS)
@@ -241,20 +248,19 @@ def inicio(recetas):
     </div>
     <button class="hero-pausa" type="button" aria-label="Pausar video de fondo"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
   </div>
+  <div class="credenciales">
+    <ul class="wrap"><li>Certificación Cofepris</li><li>Miembros del Programa Mexicano de Sanidad de Moluscos Bivalvos</li><li>Pesca silvestre de bajo impacto ecológico</li></ul>
+  </div>
 </header>
 
-<div class="credenciales">
-  <ul class="wrap"><li>Desde 1987</li><li>Certificación Cofepris</li><li>Miembros del PMSMB</li><li>Reserva del Alto Golfo</li></ul>
-</div>
-
 <section class="wrap sec grid12" aria-labelledby="chione" style="align-items:center">
-  <div class="chione-foto foto revelar">{pic(p, "chione", "Almejas Chione frescas", "(max-width: 900px) 100vw, 58vw")}</div>
+  <div class="chione-foto foto revelar">{pic(p, "chione-costal", "Costal de almejas Chione frescas", "(max-width: 900px) 100vw, 58vw")}</div>
   <div class="chione-txt revelar">
     <p class="eyebrow">Nuestro producto</p>
     <h2 class="h2" id="chione">La almeja Chione</h2>
     <hr class="rule">
     <p class="lead">Tiene una concha color blanco con crestas radiales color café a grisáceo. Es pequeña en comparación con otras especies: las más grandes llegan a medir 10 cm de largo. Esta variedad puede encontrarse de manera abundante en el Golfo de California.</p>
-    <p class="lead" style="margin-bottom:28px">Pertenecemos al Programa Mexicano de Sanidad de Moluscos Bivalvos (PMSMB) y contamos con certificación de calidad sanitaria de agua y producto otorgada por Cofepris.</p>
+    <p class="lead solo-escritorio" style="margin-bottom:28px">Pertenecemos al Programa Mexicano de Sanidad de Moluscos Bivalvos (PMSMB) y contamos con certificación de calidad sanitaria de agua y producto otorgada por Cofepris.</p>
     <a class="btn btn-azul" href="{p}productos/#almeja-chione">Ver ficha técnica {I_FLECHA}</a>
   </div>
 </section>
@@ -311,7 +317,7 @@ def inicio(recetas):
   </div>
 </section>
 
-<section aria-labelledby="otros" style="padding:80px 0 112px">
+<section class="productos-sec" aria-labelledby="otros">
   <div class="wrap sec-head">
     <div><p class="eyebrow">Productos</p><h2 class="h2" id="otros">Vivos, frescos y depurados</h2></div>
     <div class="flechas">
@@ -433,7 +439,7 @@ def productos():
 '''
     return pagina("productos/index.html", "Productos y fichas técnicas · Alto Golfo Seafoods",
                   "Almeja Chione, ostión japonés, mejillón mediterráneo y más: fichas técnicas con origen, talla, vida de anaquel y manejo.",
-                  cuerpo, "productos", og_img="chione.jpg")
+                  cuerpo, "productos", og_img="chione-costal.jpg")
 
 
 def recetario(recetas):
